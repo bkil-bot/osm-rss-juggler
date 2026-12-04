@@ -3,10 +3,10 @@
   <channel>
     <title>Changeset discussion (via bkil-bot)</title>
       <item>
-        <title>Contributor: dzalan Discussion Comment No.: 2 Comment: Szia! Arra gondolok, hogy a térképen (szerintem helyesen) railway=light_rail-ként szerepel a fogaskerekű, ezért állítottam át a megállókat/állomásokat is Light rail stop/station-re. Date: 2026-12-04T11:12:00+01:00</title>
+        <title>Contributor: infeeeee Discussion Comment No.: 3 Comment: A route kapcsolat pedig villamos: https://www.openstreetmap.org/relation/899386 Szóval ez ennyire nem egyértelmű. BKK is villamosként tartja számon, GTFS-ben is úgy van. Múltkor Tátrákat teszteltek rajta. Nem lehet hogy inkább a sínt kellett volna villamosra állítani? Régen a sín is villamos volt, itt lett átállítva HÉV-re: https://www.openstreetmap.org/changeset/85664048 Date: 2026-12-04T11:54:36+01:00</title>
         <link>https://www.openstreetmap.org/changeset/192813176</link>
-        <guid>https://www.openstreetmap.org/changeset/192813176#comment_2</guid>
-        <pubDate>2026-12-04T11:12:00+01:00</pubDate>
+        <guid>https://www.openstreetmap.org/changeset/192813176#comment_3</guid>
+        <pubDate>2026-12-04T11:54:36+01:00</pubDate>
       </item><item>
         <title>Contributor: petervelosy Discussion Comment No.: 2 Comment: Kiegészítés: a building outline-nak csak akkor nem renderelődik 3D-ben magassága, ha van rajta legalább egy building:part. Date: 2026-12-04T09:33:20+01:00</title>
         <link>https://www.openstreetmap.org/changeset/124403626</link>
