@@ -2,6 +2,36 @@
 <rss version="2.0" xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Wiki (via bkil-bot)</title>
-      
+      <item>
+        <title>Hungary/Találkozók/OSM térképest 2026-12-08: OSMCAL -Gwythyr622</title>
+        <link>https://wiki.openstreetmap.org/w/index.php?title=Hungary/Tal%C3%A1lkoz%C3%B3k/OSM_t%C3%A9rk%C3%A9pest_2026-12-08&amp;diff=3126341&amp;oldid=3126337</link>
+        <guid>https://wiki.openstreetmap.org/w/index.php?title=Hungary/Tal%C3%A1lkoz%C3%B3k/OSM_t%C3%A9rk%C3%A9pest_2026-12-08&amp;diff=3126341</guid>
+        <pubDate>Fri, 04 Dec 2026 17:23:34 GMT</pubDate>
+      </item><item>
+        <title>Hungary/Találkozók/OSM térképest 2026-12-08: Oldal létrehozás -Gwythyr622</title>
+        <link>https://wiki.openstreetmap.org/w/index.php?title=Hungary/Tal%C3%A1lkoz%C3%B3k/OSM_t%C3%A9rk%C3%A9pest_2026-12-08&amp;diff=3126337&amp;oldid=0</link>
+        <guid>https://wiki.openstreetmap.org/w/index.php?title=Hungary/Tal%C3%A1lkoz%C3%B3k/OSM_t%C3%A9rk%C3%A9pest_2026-12-08&amp;diff=3126337</guid>
+        <pubDate>Fri, 04 Dec 2026 17:16:28 GMT</pubDate>
+      </item><item>
+        <title>Hungary/Találkozók/OSM térképest 2026-11-03: &amp;quot;Formálódó&amp;quot; törlés -Gwythyr622</title>
+        <link>https://wiki.openstreetmap.org/w/index.php?title=Hungary/Tal%C3%A1lkoz%C3%B3k/OSM_t%C3%A9rk%C3%A9pest_2026-11-03&amp;diff=3126331&amp;oldid=3111461</link>
+        <guid>https://wiki.openstreetmap.org/w/index.php?title=Hungary/Tal%C3%A1lkoz%C3%B3k/OSM_t%C3%A9rk%C3%A9pest_2026-11-03&amp;diff=3126331</guid>
+        <pubDate>Fri, 04 Dec 2026 17:12:21 GMT</pubDate>
+      </item><item>
+        <title>Template:Slippymap/styles.css: @media (min-width: 640px) -Chris2map</title>
+        <link>https://wiki.openstreetmap.org/w/index.php?title=Template:Slippymap/styles.css&amp;diff=3126342&amp;oldid=2915890</link>
+        <guid>https://wiki.openstreetmap.org/w/index.php?title=Template:Slippymap/styles.css&amp;diff=3126342</guid>
+        <pubDate>Fri, 04 Dec 2026 17:23:45 GMT</pubDate>
+      </item><item>
+        <title>Hungary/Találkozók: 12.08 térképest -Gwythyr622</title>
+        <link>https://wiki.openstreetmap.org/w/index.php?title=Hungary/Tal%C3%A1lkoz%C3%B3k&amp;diff=3126329&amp;oldid=3115302</link>
+        <guid>https://wiki.openstreetmap.org/w/index.php?title=Hungary/Tal%C3%A1lkoz%C3%B3k&amp;diff=3126329</guid>
+        <pubDate>Fri, 04 Dec 2026 17:11:23 GMT</pubDate>
+      </item><item>
+        <title>Template:Slippymap: &amp;lt;templatestyles src=&amp;quot;Template:Slippymap/styles.css&amp;quot; /&amp;gt; (Talk:Wiki/Archive 13#Slippy map alignment) -Chris2map</title>
+        <link>https://wiki.openstreetmap.org/w/index.php?title=Template:Slippymap&amp;diff=3126324&amp;oldid=2488908</link>
+        <guid>https://wiki.openstreetmap.org/w/index.php?title=Template:Slippymap&amp;diff=3126324</guid>
+        <pubDate>Fri, 04 Dec 2026 16:53:24 GMT</pubDate>
+      </item>
   </channel>
 </rss>
