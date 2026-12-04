@@ -3,6 +3,11 @@
   <channel>
     <title>Changeset discussion (via bkil-bot)</title>
       <item>
+        <title>Contributor: petervelosy Discussion Comment No.: 2 Comment: Kiegészítés: a building outline-nak csak akkor nem renderelődik 3D-ben magassága, ha van rajta legalább egy building:part. Date: 2026-12-04T09:33:20+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/124403626</link>
+        <guid>https://www.openstreetmap.org/changeset/124403626#comment_2</guid>
+        <pubDate>2026-12-04T09:33:20+01:00</pubDate>
+      </item><item>
         <title>Contributor: gwythyr622 Discussion Comment No.: 2 Comment: Hello! You are right, the nature reserve area outline became duplicated during the info fill-up. It was clarified now, keeping only one geometry. Date: 2026-12-03T20:19:40+01:00</title>
         <link>https://www.openstreetmap.org/changeset/192737841</link>
         <guid>https://www.openstreetmap.org/changeset/192737841#comment_2</guid>
