@@ -3,6 +3,11 @@
   <channel>
     <title>Changeset discussion (via bkil-bot)</title>
       <item>
+        <title>Contributor: Bence98 Discussion Comment No.: 1 Comment: I don't think `only` is a valid value for https://wiki.openstreetmap.org/wiki/Key:recycling:green_waste . I only see `yes` and `no` as valid values. That change should be reverted. Date: 2026-12-04T23:48:01+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/192142928</link>
+        <guid>https://www.openstreetmap.org/changeset/192142928#comment_1</guid>
+        <pubDate>2026-12-04T23:48:01+01:00</pubDate>
+      </item><item>
         <title>Contributor: infeeeee Discussion Comment No.: 3 Comment: A route kapcsolat pedig villamos: https://www.openstreetmap.org/relation/899386 Szóval ez ennyire nem egyértelmű. BKK is villamosként tartja számon, GTFS-ben is úgy van. Múltkor Tátrákat teszteltek rajta. Nem lehet hogy inkább a sínt kellett volna villamosra állítani? Régen a sín is villamos volt, itt lett átállítva HÉV-re: https://www.openstreetmap.org/changeset/85664048 Date: 2026-12-04T11:54:36+01:00</title>
         <link>https://www.openstreetmap.org/changeset/192813176</link>
         <guid>https://www.openstreetmap.org/changeset/192813176#comment_3</guid>
