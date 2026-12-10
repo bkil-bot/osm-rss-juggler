@@ -3,8 +3,19 @@
   <channel>
     <title>Notes (via bkil-bot)</title>
       <item>
+        <title>new note 5671302 (near Újváros, Paks) / 
+      Created &lt;time title=&quot;10 December 2026 at 09:15&quot; datetime=&quot;2026-12-10T09:15:42Z&quot;&gt;15 minutes ago&lt;/time&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;note-comment-text&quot;&gt;Hiba jelzése:
+Ezen a helyrajzi számon nem a Dózsa György út, hanem Tolnai út található! Lásd ezen az oldalon:
+https://www.oeny.hu/oeny/hrsz-kereso/ 
+Paks (belterület) 3537/32 hrsz</title>
+        <link>https://www.openstreetmap.org/note/5671302#c12690433</link>
+        <guid>https://www.openstreetmap.org/note/5671302#c12690433</guid>
+        <pubDate>Thu, 10 Dec 2026 09:15:42 +0000</pubDate>
+      </item><item>
         <title>new note 5671202 (near Csesznek) / 
-      Created &lt;time title=&quot;10 December 2026 at 07:19&quot; datetime=&quot;2026-12-10T07:19:49Z&quot;&gt;about 1 hour ago&lt;/time&gt;
+      Created &lt;time title=&quot;10 December 2026 at 07:19&quot; datetime=&quot;2026-12-10T07:19:49Z&quot;&gt;about 2 hours ago&lt;/time&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Fix VIDAR / traffipax kamera, mindkét irányt méri, megengedett sebesség: 60 km/h</title>
         <link>https://www.openstreetmap.org/note/5671202#c12690116</link>
@@ -12,7 +23,7 @@
         <pubDate>Thu, 10 Dec 2026 07:19:49 +0000</pubDate>
       </item><item>
         <title>new note 5670905 (near Mágocs) / 
-      Created &lt;time title=&quot; 9 December 2026 at 21:08&quot; datetime=&quot;2026-12-09T21:08:52Z&quot;&gt;about 11 hours ago&lt;/time&gt;
+      Created &lt;time title=&quot; 9 December 2026 at 21:08&quot; datetime=&quot;2026-12-09T21:08:52Z&quot;&gt;about 12 hours ago&lt;/time&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Stop</title>
         <link>https://www.openstreetmap.org/note/5670905#c12689317</link>
@@ -20,7 +31,7 @@
         <pubDate>Wed, 09 Dec 2026 21:08:52 +0000</pubDate>
       </item><item>
         <title>new note 5670903 (near Mágocs) / 
-      Created &lt;time title=&quot; 9 December 2026 at 21:08&quot; datetime=&quot;2026-12-09T21:08:42Z&quot;&gt;about 11 hours ago&lt;/time&gt;
+      Created &lt;time title=&quot; 9 December 2026 at 21:08&quot; datetime=&quot;2026-12-09T21:08:42Z&quot;&gt;about 12 hours ago&lt;/time&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Stop</title>
         <link>https://www.openstreetmap.org/note/5670903#c12689314</link>
@@ -28,11 +39,11 @@
         <pubDate>Wed, 09 Dec 2026 21:08:42 +0000</pubDate>
       </item><item>
         <title>closed note 5670250 (near Gloriett-telep, 18th district) / 
-      Created &lt;time title=&quot; 9 December 2026 at 09:56&quot; datetime=&quot;2026-12-09T09:56:07Z&quot;&gt;about 23 hours ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/valek&quot;&gt;valek&lt;/a&gt;
+      Created &lt;time title=&quot; 9 December 2026 at 09:56&quot; datetime=&quot;2026-12-09T09:56:07Z&quot;&gt;about 24 hours ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/valek&quot;&gt;valek&lt;/a&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Ennek a szakasznak a neve már nincs rajta a https://geoportal.vizugy.hu/portal/apps/webappviewer/index.html?id=5f07d2ce942b4ca6959d9a7671a58d54&amp;amp;fbclid -on. 
 Nem tudom, hogyan kell szétválasztani a korábbi patakrészektől a vonalat. / 
-      Resolved &lt;time title=&quot; 9 December 2026 at 19:58&quot; datetime=&quot;2026-12-09T19:58:12Z&quot;&gt;about 13 hours ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/qstep&quot;&gt;qstep&lt;/a&gt;
+      Resolved &lt;time title=&quot; 9 December 2026 at 19:58&quot; datetime=&quot;2026-12-09T19:58:12Z&quot;&gt;about 14 hours ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/qstep&quot;&gt;qstep&lt;/a&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Üdv. Töröltem az OVF 2025-ös adataiban is hiányzó szakaszokat. A szép megoldás ebben az esetben, ha a teljes ágat kapcsolatba foglaljuk és az kap nevet. Az official_name nem szükséges, hiszen nem tér el a sima névtől. Kérlek használd a name=* címkét inkább!
 
@@ -46,7 +57,7 @@ További jó szerkesztést!</title>
         <pubDate>Wed, 09 Dec 2026 19:58:12 +0000</pubDate>
       </item><item>
         <title>new note 5670310 (near Erzsébetfalva, 20th district) / 
-      Created &lt;time title=&quot; 9 December 2026 at 11:07&quot; datetime=&quot;2026-12-09T11:07:04Z&quot;&gt;about 21 hours ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/toboz&quot;&gt;toboz&lt;/a&gt;
+      Created &lt;time title=&quot; 9 December 2026 at 11:07&quot; datetime=&quot;2026-12-09T11:07:04Z&quot;&gt;about 22 hours ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/toboz&quot;&gt;toboz&lt;/a&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;In overlay &amp;quot;Helyek&amp;quot; for https://osm.org/node/14470369120 (0 emeleten: Számítástechnika (Számítógépbolt)), via SCEE-mc 64.1-mc.4:
 
@@ -56,7 +67,7 @@ Packeta átvételi pont</title>
         <pubDate>Wed, 09 Dec 2026 11:07:04 +0000</pubDate>
       </item><item>
         <title>new note 5670250 (near Gloriett-telep, 18th district) / 
-      Created &lt;time title=&quot; 9 December 2026 at 09:56&quot; datetime=&quot;2026-12-09T09:56:07Z&quot;&gt;about 23 hours ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/valek&quot;&gt;valek&lt;/a&gt;
+      Created &lt;time title=&quot; 9 December 2026 at 09:56&quot; datetime=&quot;2026-12-09T09:56:07Z&quot;&gt;about 24 hours ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/valek&quot;&gt;valek&lt;/a&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Ennek a szakasznak a neve már nincs rajta a https://geoportal.vizugy.hu/portal/apps/webappviewer/index.html?id=5f07d2ce942b4ca6959d9a7671a58d54&amp;amp;fbclid -on. 
 Nem tudom, hogyan kell szétválasztani a korábbi patakrészektől a vonalat.</title>
@@ -109,7 +120,7 @@ bicycle_parking=stands</title>
         <pubDate>Tue, 08 Dec 2026 18:31:02 +0000</pubDate>
       </item><item>
         <title>closed note 5669182 (near Soroksár, 23rd district) / 
-      Created &lt;time title=&quot; 8 December 2026 at 14:36&quot; datetime=&quot;2026-12-08T14:36:30Z&quot;&gt;1 day ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/valek&quot;&gt;valek&lt;/a&gt;
+      Created &lt;time title=&quot; 8 December 2026 at 14:36&quot; datetime=&quot;2026-12-08T14:36:30Z&quot;&gt;2 days ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/valek&quot;&gt;valek&lt;/a&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Itt az egész csatornát egy trapézzal elzárni, és az talán megemeli annyira a vízszintet, hogy a Kert csatornáiban is lesz ismét víz. / 
       Updated &lt;time title=&quot; 8 December 2026 at 16:34&quot; datetime=&quot;2026-12-08T16:34:51Z&quot;&gt;1 day ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/infeeeee&quot;&gt;infeeeee&lt;/a&gt;
@@ -133,7 +144,7 @@ bicycle_parking=stands</title>
         <pubDate>Tue, 08 Dec 2026 17:23:22 +0000</pubDate>
       </item><item>
         <title>new comment 5669182 (near Soroksár, 23rd district) / 
-      Created &lt;time title=&quot; 8 December 2026 at 14:36&quot; datetime=&quot;2026-12-08T14:36:30Z&quot;&gt;1 day ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/valek&quot;&gt;valek&lt;/a&gt;
+      Created &lt;time title=&quot; 8 December 2026 at 14:36&quot; datetime=&quot;2026-12-08T14:36:30Z&quot;&gt;2 days ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/valek&quot;&gt;valek&lt;/a&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Itt az egész csatornát egy trapézzal elzárni, és az talán megemeli annyira a vízszintet, hogy a Kert csatornáiban is lesz ismét víz. / 
       Updated &lt;time title=&quot; 8 December 2026 at 16:34&quot; datetime=&quot;2026-12-08T16:34:51Z&quot;&gt;1 day ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/infeeeee&quot;&gt;infeeeee&lt;/a&gt;
@@ -170,7 +181,7 @@ bicycle_parking=stands</title>
         <pubDate>Tue, 08 Dec 2026 16:09:56 +0000</pubDate>
       </item><item>
         <title>new note 5669228 (near Középső-Ferencváros, 9th district) / 
-      Created &lt;time title=&quot; 8 December 2026 at 15:00&quot; datetime=&quot;2026-12-08T15:00:41Z&quot;&gt;1 day ago&lt;/time&gt;
+      Created &lt;time title=&quot; 8 December 2026 at 15:00&quot; datetime=&quot;2026-12-08T15:00:41Z&quot;&gt;2 days ago&lt;/time&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Gránit Bank (bankautomata): Ez a Gránit Bank-automata valószínűleg nem létezik: a bank tájékoztatása szerint Budapesten és Pest megyében csak két automatájuk van (Váci út 17. és Westend).
 
@@ -185,7 +196,7 @@ bicycle_parking=stands</title>
   &lt;div class=&quot;note-comment-text&quot;&gt;Adana Döner Kebab, H-Szo 10-20h, beülős is
 
 #OsmAnd / 
-      Resolved &lt;time title=&quot; 8 December 2026 at 15:00&quot; datetime=&quot;2026-12-08T15:00:05Z&quot;&gt;1 day ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/itineris&quot;&gt;itineris&lt;/a&gt;
+      Resolved &lt;time title=&quot; 8 December 2026 at 15:00&quot; datetime=&quot;2026-12-08T15:00:05Z&quot;&gt;2 days ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/itineris&quot;&gt;itineris&lt;/a&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Felvittem.</title>
         <link>https://www.openstreetmap.org/note/5668992#c12685110</link>
@@ -198,7 +209,7 @@ bicycle_parking=stands</title>
   &lt;div class=&quot;note-comment-text&quot;&gt;ATM van
 
 #OsmAnd / 
-      Resolved &lt;time title=&quot; 8 December 2026 at 14:59&quot; datetime=&quot;2026-12-08T14:59:58Z&quot;&gt;1 day ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/itineris&quot;&gt;itineris&lt;/a&gt;
+      Resolved &lt;time title=&quot; 8 December 2026 at 14:59&quot; datetime=&quot;2026-12-08T14:59:58Z&quot;&gt;2 days ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/itineris&quot;&gt;itineris&lt;/a&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Megvan.</title>
         <link>https://www.openstreetmap.org/note/5668970#c12685109</link>
@@ -206,7 +217,7 @@ bicycle_parking=stands</title>
         <pubDate>Tue, 08 Dec 2026 14:59:58 +0000</pubDate>
       </item><item>
         <title>new note 5669182 (near Soroksár, 23rd district) / 
-      Created &lt;time title=&quot; 8 December 2026 at 14:36&quot; datetime=&quot;2026-12-08T14:36:30Z&quot;&gt;1 day ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/valek&quot;&gt;valek&lt;/a&gt;
+      Created &lt;time title=&quot; 8 December 2026 at 14:36&quot; datetime=&quot;2026-12-08T14:36:30Z&quot;&gt;2 days ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/valek&quot;&gt;valek&lt;/a&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;Itt az egész csatornát egy trapézzal elzárni, és az talán megemeli annyira a vízszintet, hogy a Kert csatornáiban is lesz ismét víz.</title>
         <link>https://www.openstreetmap.org/note/5669182#c12685031</link>
@@ -456,7 +467,7 @@ https://westnordost.de/p/231456.jpg /
         <pubDate>Mon, 07 Dec 2026 15:26:23 +0000</pubDate>
       </item><item>
         <title>closed note 5661601 (near Hatvan utcai kert, Debrecen) / 
-      Created &lt;time title=&quot; 2 December 2026 at 21:22&quot; datetime=&quot;2026-12-02T21:22:58Z&quot;&gt;7 days ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/Aquila70&quot;&gt;Aquila70&lt;/a&gt;
+      Created &lt;time title=&quot; 2 December 2026 at 21:22&quot; datetime=&quot;2026-12-02T21:22:58Z&quot;&gt;8 days ago&lt;/time&gt; by &lt;a class=&quot;mw-100 d-inline-block align-bottom text-truncate text-wrap&quot; dir=&quot;auto&quot; href=&quot;https://www.openstreetmap.org/user/Aquila70&quot;&gt;Aquila70&lt;/a&gt;
   &lt;/div&gt;
   &lt;div class=&quot;note-comment-text&quot;&gt;&amp;quot;A kategóriát nem tudom módosítani ebben az applikációban, Praktiker barkács áruház van a helyén.&amp;quot;
 OSM snapshot date: 2026-11-10T01:49:11Z
