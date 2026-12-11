@@ -3,6 +3,26 @@
   <channel>
     <title>Changeset discussion (via bkil-bot)</title>
       <item>
+        <title>Contributor: woodpeck Discussion Comment No.: 1 Comment: This changeset has been reverted fully or in part by changesets 193141403, 193141482, 193141433 where the changeset comment is: revert undiscussed import Date: 2026-12-11T09:09:54+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/190485245</link>
+        <guid>https://www.openstreetmap.org/changeset/190485245#comment_1</guid>
+        <pubDate>2026-12-11T09:09:54+01:00</pubDate>
+      </item><item>
+        <title>Contributor: woodpeck Discussion Comment No.: 1 Comment: This changeset has been reverted fully or in part by changesets 193141403, 193141482, 193141433 where the changeset comment is: revert undiscussed import Date: 2026-12-11T09:09:53+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/190477779</link>
+        <guid>https://www.openstreetmap.org/changeset/190477779#comment_1</guid>
+        <pubDate>2026-12-11T09:09:53+01:00</pubDate>
+      </item><item>
+        <title>Contributor: woodpeck Discussion Comment No.: 1 Comment: This changeset has been reverted fully or in part by changesets 193141403, 193141482, 193141433 where the changeset comment is: revert undiscussed import Date: 2026-12-11T09:08:47+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/190495778</link>
+        <guid>https://www.openstreetmap.org/changeset/190495778#comment_1</guid>
+        <pubDate>2026-12-11T09:08:47+01:00</pubDate>
+      </item><item>
+        <title>Contributor: woodpeck Discussion Comment No.: 2 Comment: This changeset has been reverted fully or in part by changesets 193141403, 193141482, 193141433 where the changeset comment is: revert undiscussed import Date: 2026-12-11T09:08:47+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/190580619</link>
+        <guid>https://www.openstreetmap.org/changeset/190580619#comment_2</guid>
+        <pubDate>2026-12-11T09:08:47+01:00</pubDate>
+      </item><item>
         <title>Contributor: qstep Discussion Comment No.: 3 Comment: Úgy látom javítottad, köszi! Feltöltés után kell 1-2 perc, mire frissül osm.org-on. Ha nem látszik, hard reload kell neki (gyorsítótár törlése). Date: 2026-12-10T12:42:26+01:00</title>
         <link>https://www.openstreetmap.org/changeset/193055293</link>
         <guid>https://www.openstreetmap.org/changeset/193055293#comment_3</guid>
@@ -42,11 +62,6 @@
         <link>https://www.openstreetmap.org/changeset/192813176</link>
         <guid>https://www.openstreetmap.org/changeset/192813176#comment_3</guid>
         <pubDate>2026-12-04T11:54:36+01:00</pubDate>
-      </item><item>
-        <title>Contributor: petervelosy Discussion Comment No.: 2 Comment: Kiegészítés: a building outline-nak csak akkor nem renderelődik 3D-ben magassága, ha van rajta legalább egy building:part. Date: 2026-12-04T09:33:20+01:00</title>
-        <link>https://www.openstreetmap.org/changeset/124403626</link>
-        <guid>https://www.openstreetmap.org/changeset/124403626#comment_2</guid>
-        <pubDate>2026-12-04T09:33:20+01:00</pubDate>
       </item>
   </channel>
 </rss>
