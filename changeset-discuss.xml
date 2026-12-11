@@ -3,6 +3,16 @@
   <channel>
     <title>Changeset discussion (via bkil-bot)</title>
       <item>
+        <title>Contributor: petervelosy Discussion Comment No.: 1 Comment: A https://kozbeszerzes.hu szerint nem csak a döntőbizottság van itt, hanem az egész Közbeszerzési Hatóság. Nem lenne érdemes vajon átnevezni a node-ot? Date: 2026-12-11T22:22:53+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/63768381</link>
+        <guid>https://www.openstreetmap.org/changeset/63768381#comment_1</guid>
+        <pubDate>2026-12-11T22:22:53+01:00</pubDate>
+      </item><item>
+        <title>Contributor: Sappada14 Discussion Comment No.: 2 Comment: I don't remember what I wrote down; I might have made a mistake. Date: 2026-12-11T21:35:56+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/187742334</link>
+        <guid>https://www.openstreetmap.org/changeset/187742334#comment_2</guid>
+        <pubDate>2026-12-11T21:35:56+01:00</pubDate>
+      </item><item>
         <title>Contributor: infeeeee Discussion Comment No.: 1 Comment: Szia! Javítottam mindkét patakot itt: https://www.openstreetmap.org/changeset/193171020 Megjegyzéseim: Vízfolyásoknál számít a vonal iránya, arrafele kell rajzolni, amerre a víz folyik, azaz lefele. Így kaphatunk ilyen szép megjelenítőket: https://waterwaymap.org A reláció tagjaira nem kell a type=waterway címke, az csak a relácíónak a típusát adja meg. Az általad használt iD szerkesztőben nem túl kidolgozott a reláció szerkesztés, ebből eredt a frusztrációd az egyik módosításcsomagodban. Az ilyen bonyolultabb dolgokat JOSM-ben ajánlott csinálni. További jó térképezést! Date: 2026-12-11T21:02:02+01:00</title>
         <link>https://www.openstreetmap.org/changeset/193140576</link>
         <guid>https://www.openstreetmap.org/changeset/193140576#comment_1</guid>
@@ -38,14 +48,14 @@
         <guid>https://www.openstreetmap.org/changeset/190477779#comment_1</guid>
         <pubDate>2026-12-11T09:09:53+01:00</pubDate>
       </item><item>
-        <title>Contributor: woodpeck Discussion Comment No.: 1 Comment: This changeset has been reverted fully or in part by changesets 193141403, 193141482, 193141433 where the changeset comment is: revert undiscussed import Date: 2026-12-11T09:08:47+01:00</title>
-        <link>https://www.openstreetmap.org/changeset/190495778</link>
-        <guid>https://www.openstreetmap.org/changeset/190495778#comment_1</guid>
-        <pubDate>2026-12-11T09:08:47+01:00</pubDate>
-      </item><item>
         <title>Contributor: woodpeck Discussion Comment No.: 2 Comment: This changeset has been reverted fully or in part by changesets 193141403, 193141482, 193141433 where the changeset comment is: revert undiscussed import Date: 2026-12-11T09:08:47+01:00</title>
         <link>https://www.openstreetmap.org/changeset/190580619</link>
         <guid>https://www.openstreetmap.org/changeset/190580619#comment_2</guid>
+        <pubDate>2026-12-11T09:08:47+01:00</pubDate>
+      </item><item>
+        <title>Contributor: woodpeck Discussion Comment No.: 1 Comment: This changeset has been reverted fully or in part by changesets 193141403, 193141482, 193141433 where the changeset comment is: revert undiscussed import Date: 2026-12-11T09:08:47+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/190495778</link>
+        <guid>https://www.openstreetmap.org/changeset/190495778#comment_1</guid>
         <pubDate>2026-12-11T09:08:47+01:00</pubDate>
       </item><item>
         <title>Contributor: qstep Discussion Comment No.: 3 Comment: Úgy látom javítottad, köszi! Feltöltés után kell 1-2 perc, mire frissül osm.org-on. Ha nem látszik, hard reload kell neki (gyorsítótár törlése). Date: 2026-12-10T12:42:26+01:00</title>
