@@ -3,6 +3,26 @@
   <channel>
     <title>Changeset discussion (via bkil-bot)</title>
       <item>
+        <title>Contributor: urbalazs Discussion Comment No.: 1 Comment: Kedves Csaba! Azt írtad a módosításcsomag forrásába, hogy helyismeret alapján szerkesztettél. Én is ismerem a környéket, de ezeket az utcának hivatalosan nem így hívják, nincsenek is kitáblázva. A fővárosi közterületnév-jegyzékben sem szerepelnek ezek az elnevezések. Az OpenStreetMapre csak olyan adat kerülhet fel, amely a helyszínen ellenőrizhető, például az utcatábláról leolvasható. Most visszavontam a szerkesztésed, mert az utca átnevezése nem indokolt, ráadásul az egyik kerítést is arrébb húztad 1 kilométerrel véletlenül. Date: 2026-12-11T13:09:47+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/193100012</link>
+        <guid>https://www.openstreetmap.org/changeset/193100012#comment_1</guid>
+        <pubDate>2026-12-11T13:09:47+01:00</pubDate>
+      </item><item>
+        <title>Contributor: qstep Discussion Comment No.: 1 Comment: Szia. Itt két kereszt van közel egymáshoz? Fent van egy ilyen is: https://www.openstreetmap.org/node/11758475519 Date: 2026-12-11T12:51:29+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/193106687</link>
+        <guid>https://www.openstreetmap.org/changeset/193106687#comment_1</guid>
+        <pubDate>2026-12-11T12:51:29+01:00</pubDate>
+      </item><item>
+        <title>Contributor: qstep Discussion Comment No.: 1 Comment: Üdv. A Q billentyűvel tudod derékszögesíteni a felrajzolt házakat. A rajzoláshoz kérlek használd a 2015-ös FÖMI réteget, ami országosan 20-40cm pontosságú. Date: 2026-12-11T12:49:08+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/193103507</link>
+        <guid>https://www.openstreetmap.org/changeset/193103507#comment_1</guid>
+        <pubDate>2026-12-11T12:49:08+01:00</pubDate>
+      </item><item>
+        <title>Contributor: qstep Discussion Comment No.: 1 Comment: Szia. Visszaírták a neveket: https://www.openstreetmap.org/changeset/193100012 Emlékszel esetleg, mi volt itt a levelezés? Most a HÉSZ-ben Párhuzamos út és Dráva utca szerepel: https://njt.jog.gov.hu/document/04/0468LL_19-454451.png Bp. utcanévjegyzéke pedig Héja utcának nevezi a korábbi XXII. kerületi Dráva utcát, Párhuzamos pedig nem szerepel benne: https://einfoszab.budapest.hu/documentLibrary/Index/2917?key=sajat-fenntartasu-adatbazisok&amp;type=31 Date: 2026-12-11T12:46:12+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/97234263</link>
+        <guid>https://www.openstreetmap.org/changeset/97234263#comment_1</guid>
+        <pubDate>2026-12-11T12:46:12+01:00</pubDate>
+      </item><item>
         <title>Contributor: woodpeck Discussion Comment No.: 1 Comment: This changeset has been reverted fully or in part by changesets 193141403, 193141482, 193141433 where the changeset comment is: revert undiscussed import Date: 2026-12-11T09:09:54+01:00</title>
         <link>https://www.openstreetmap.org/changeset/190485245</link>
         <guid>https://www.openstreetmap.org/changeset/190485245#comment_1</guid>
