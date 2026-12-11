@@ -3,6 +3,11 @@
   <channel>
     <title>Changeset discussion (via bkil-bot)</title>
       <item>
+        <title>Contributor: infeeeee Discussion Comment No.: 1 Comment: Szia! Javítottam mindkét patakot itt: https://www.openstreetmap.org/changeset/193171020 Megjegyzéseim: Vízfolyásoknál számít a vonal iránya, arrafele kell rajzolni, amerre a víz folyik, azaz lefele. Így kaphatunk ilyen szép megjelenítőket: https://waterwaymap.org A reláció tagjaira nem kell a type=waterway címke, az csak a relácíónak a típusát adja meg. Az általad használt iD szerkesztőben nem túl kidolgozott a reláció szerkesztés, ebből eredt a frusztrációd az egyik módosításcsomagodban. Az ilyen bonyolultabb dolgokat JOSM-ben ajánlott csinálni. További jó térképezést! Date: 2026-12-11T21:02:02+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/193140576</link>
+        <guid>https://www.openstreetmap.org/changeset/193140576#comment_1</guid>
+        <pubDate>2026-12-11T21:02:02+01:00</pubDate>
+      </item><item>
         <title>Contributor: urbalazs Discussion Comment No.: 1 Comment: Kedves Csaba! Azt írtad a módosításcsomag forrásába, hogy helyismeret alapján szerkesztettél. Én is ismerem a környéket, de ezeket az utcának hivatalosan nem így hívják, nincsenek is kitáblázva. A fővárosi közterületnév-jegyzékben sem szerepelnek ezek az elnevezések. Az OpenStreetMapre csak olyan adat kerülhet fel, amely a helyszínen ellenőrizhető, például az utcatábláról leolvasható. Most visszavontam a szerkesztésed, mert az utca átnevezése nem indokolt, ráadásul az egyik kerítést is arrébb húztad 1 kilométerrel véletlenül. Date: 2026-12-11T13:09:47+01:00</title>
         <link>https://www.openstreetmap.org/changeset/193100012</link>
         <guid>https://www.openstreetmap.org/changeset/193100012#comment_1</guid>
