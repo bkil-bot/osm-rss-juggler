@@ -3,6 +3,11 @@
   <channel>
     <title>Changeset discussion (via bkil-bot)</title>
       <item>
+        <title>Contributor: vasony Discussion Comment No.: 1 Comment: Szia Sanyi! Mindkét aztomata lett a ref=204 lett, melyik a jó? node/14457584217 node/14463946907 Tamás Date: 2026-12-13T19:09:28+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/192996994</link>
+        <guid>https://www.openstreetmap.org/changeset/192996994#comment_1</guid>
+        <pubDate>2026-12-13T19:09:28+01:00</pubDate>
+      </item><item>
         <title>Contributor: lyctkel Discussion Comment No.: 1 Comment: Hi ESándor, at https://www.openstreetmap.org/node/14436313185 you wrote recycling: That tag is only used here. I suppose you wanted to add something like recycling:glass_bottles etc. Kind regards, lyctkel Date: 2026-12-13T08:05:09+01:00</title>
         <link>https://www.openstreetmap.org/changeset/192701256</link>
         <guid>https://www.openstreetmap.org/changeset/192701256#comment_1</guid>
@@ -63,14 +68,14 @@
         <guid>https://www.openstreetmap.org/changeset/190477779#comment_1</guid>
         <pubDate>2026-12-11T09:09:53+01:00</pubDate>
       </item><item>
-        <title>Contributor: woodpeck Discussion Comment No.: 1 Comment: This changeset has been reverted fully or in part by changesets 193141403, 193141482, 193141433 where the changeset comment is: revert undiscussed import Date: 2026-12-11T09:08:47+01:00</title>
-        <link>https://www.openstreetmap.org/changeset/190495778</link>
-        <guid>https://www.openstreetmap.org/changeset/190495778#comment_1</guid>
-        <pubDate>2026-12-11T09:08:47+01:00</pubDate>
-      </item><item>
         <title>Contributor: woodpeck Discussion Comment No.: 2 Comment: This changeset has been reverted fully or in part by changesets 193141403, 193141482, 193141433 where the changeset comment is: revert undiscussed import Date: 2026-12-11T09:08:47+01:00</title>
         <link>https://www.openstreetmap.org/changeset/190580619</link>
         <guid>https://www.openstreetmap.org/changeset/190580619#comment_2</guid>
+        <pubDate>2026-12-11T09:08:47+01:00</pubDate>
+      </item><item>
+        <title>Contributor: woodpeck Discussion Comment No.: 1 Comment: This changeset has been reverted fully or in part by changesets 193141403, 193141482, 193141433 where the changeset comment is: revert undiscussed import Date: 2026-12-11T09:08:47+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/190495778</link>
+        <guid>https://www.openstreetmap.org/changeset/190495778#comment_1</guid>
         <pubDate>2026-12-11T09:08:47+01:00</pubDate>
       </item><item>
         <title>Contributor: qstep Discussion Comment No.: 3 Comment: Úgy látom javítottad, köszi! Feltöltés után kell 1-2 perc, mire frissül osm.org-on. Ha nem látszik, hard reload kell neki (gyorsítótár törlése). Date: 2026-12-10T12:42:26+01:00</title>
