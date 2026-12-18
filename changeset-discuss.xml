@@ -3,10 +3,10 @@
   <channel>
     <title>Changeset discussion (via bkil-bot)</title>
       <item>
-        <title>Contributor: Mateusz Konieczny Discussion Comment No.: 1 Comment: Hello! You used cuisine=iris on https://www.openstreetmap.org/node/1659110068/history Have you maybe meant cuisine=irish ? I am pretty sure that it is a typo, but not sure enough to just replace it (I edited some objects where situation seemed more clear to me). Or have you used this value deliberately? In such case, what was the intended meaning? If it is a mistake - can you fix it? Date: 2026-12-18T08:03:37+01:00</title>
+        <title>Contributor: OSM KAMI Discussion Comment No.: 2 Comment: Yes, you are right! Date: 2026-12-18T09:36:04+01:00</title>
         <link>https://www.openstreetmap.org/changeset/27458687</link>
-        <guid>https://www.openstreetmap.org/changeset/27458687#comment_1</guid>
-        <pubDate>2026-12-18T08:03:37+01:00</pubDate>
+        <guid>https://www.openstreetmap.org/changeset/27458687#comment_2</guid>
+        <pubDate>2026-12-18T09:36:04+01:00</pubDate>
       </item><item>
         <title>Contributor: itineris Discussion Comment No.: 1 Comment: Szia! Egy elkészült körforgalmat nem így jelöljük. Ha szeretnéd, hogy valaki észrevegye és megcsinálja, akkor inkább térképjegyzetet használj! A körforgalom nem oneway=yes, hanem junction=roundabout. Köszönöm: Ákos Date: 2026-12-17T20:59:38+01:00</title>
         <link>https://www.openstreetmap.org/changeset/192593340</link>
