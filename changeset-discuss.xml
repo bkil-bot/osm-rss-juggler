@@ -3,10 +3,15 @@
   <channel>
     <title>Changeset discussion (via bkil-bot)</title>
       <item>
-        <title>Contributor: vasony Discussion Comment No.: 1 Comment: Jó sok automatát felvittél az elmúlt évben, nincs fotó ezekről,? Mert a NAV ref számok és a típusok is hiányoznak. Date: 2026-12-27T09:19:56+01:00</title>
+        <title>Contributor: gwythyr622 Discussion Comment No.: 2 Comment: Hello! Thank you for spotting it! It was accidentally left there. Now it is corrected Date: 2026-12-27T19:24:12+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/193151142</link>
+        <guid>https://www.openstreetmap.org/changeset/193151142#comment_2</guid>
+        <pubDate>2026-12-27T19:24:12+01:00</pubDate>
+      </item><item>
+        <title>Contributor: gwythyr622 Discussion Comment No.: 2 Comment: A kontextus az alapvetően ugyanaz, ami talán korábbi changeset-ben és beszélgetésben is előkerült. Gyors, sokszor csak 5-10 perces átszállások alatt próbálok az érintett állomásokon annyi dolgot feltérképezni (hiányzók főleg, meglévőeknél némi fejlesztés), amennyi csak belefér. A munkamódszer alapvetően 1: EveryDoor-ban szerkesztés még a helyszínen (ha belefér). 2: gyors jegyzet OsmAnd-ban, hogy mit vigyek fel otthon 3: a legritkább esetben, ha az első kettő nem megy, akkor fényképezek, és az alapján szerkesztem otthon. Szóval a helyek döntő többségéről sajnos nincs fotó. NAV refszámoknál bevallom azokra feküdtem rá (kávéautomata pl.), aminél ez volt az egyértelműen kimatricázott ref. MÁV automatáknál is valahol biztos fent van, de azt jobban kell keresni. Automata típus térképezéssel meg még nem volt dolgom eddig :O Date: 2026-12-27T19:12:57+01:00</title>
         <link>https://www.openstreetmap.org/changeset/193547163</link>
-        <guid>https://www.openstreetmap.org/changeset/193547163#comment_1</guid>
-        <pubDate>2026-12-27T09:19:56+01:00</pubDate>
+        <guid>https://www.openstreetmap.org/changeset/193547163#comment_2</guid>
+        <pubDate>2026-12-27T19:12:57+01:00</pubDate>
       </item><item>
         <title>Contributor: balint36 Discussion Comment No.: 1 Comment: Why did you added 3 more subway entrances that don't lead to any subway/metro station? Trust me, people in Hungary knows better the entrances of our own metro system so we left them out. Date: 2026-12-26T19:39:56+01:00</title>
         <link>https://www.openstreetmap.org/changeset/192956072</link>
@@ -17,11 +22,6 @@
         <link>https://www.openstreetmap.org/changeset/122596185</link>
         <guid>https://www.openstreetmap.org/changeset/122596185#comment_2</guid>
         <pubDate>2026-12-26T18:23:06+01:00</pubDate>
-      </item><item>
-        <title>Contributor: user_5359 Discussion Comment No.: 1 Comment: Hello! Please have a look on http://www.openstreetmap.org/way/1593316642. What is the mean of the tag npi = Fertő-Hanság NPI? Date: 2026-12-26T09:05:52+01:00</title>
-        <link>https://www.openstreetmap.org/changeset/193151142</link>
-        <guid>https://www.openstreetmap.org/changeset/193151142#comment_1</guid>
-        <pubDate>2026-12-26T09:05:52+01:00</pubDate>
       </item><item>
         <title>Contributor: Adam_Piszczek Discussion Comment No.: 4 Comment: https://www.openstreetmap.org/way/78509343#map=19/47.798509/19.105222&amp;layers=N Date: 2026-12-25T17:31:30+01:00</title>
         <link>https://www.openstreetmap.org/changeset/170644753</link>
