@@ -3,6 +3,11 @@
   <channel>
     <title>Changeset discussion (via bkil-bot)</title>
       <item>
+        <title>Contributor: NeisBot Discussion Comment No.: 1 Comment: Welcome, and thanks for contributing! While reviewing your changeset, I noticed that one or more nodes may have been moved unintentionally, potentially affecting the geometry of connected ways. The automated check looks for situations where moving a node may cause connected ways to cross other ways without sharing a common node, or introduce unusual shapes such as sharp bends, zigzags, or abrupt changes in direction. ⚠️️ Potentially affected element(s): https://osm.org/node/9258709351 v2 https://osm.org/way/1003301896 v2 | Sharp Bend Could you please take a moment to review the geometry and check whether the changes reflect the actual situation on the ground? If everything looks correct, no changes are necessary. A short reply here would be appreciated. #WayGeometryCheck --- https://resultmaps.neis-one.org/osm-change-viz?c=194025059 Date: 2026-12-30T12:15:40+01:00</title>
+        <link>https://www.openstreetmap.org/changeset/194025059</link>
+        <guid>https://www.openstreetmap.org/changeset/194025059#comment_1</guid>
+        <pubDate>2026-12-30T12:15:40+01:00</pubDate>
+      </item><item>
         <title>Contributor: vasony Discussion Comment No.: 2 Comment: És a leírás szerint &quot;Penny bejárata mellett&quot;, ha áthelyezték, akkor majd frissíteni kell, jelenleg a gls oldalán &quot;nem elérhető&quot; státuszban van. Date: 2026-12-30T11:25:26+01:00</title>
         <link>https://www.openstreetmap.org/changeset/193947519</link>
         <guid>https://www.openstreetmap.org/changeset/193947519#comment_2</guid>
