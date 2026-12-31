@@ -3,6 +3,41 @@
   <channel>
     <title>en.osm.town/@openstreetmap.rss (via bkil-bot)</title>
       <item>
+        <title>shortbread-tilemaker now supports version 1.1 of the Shortbread vector tile specification. That adds new POI categories, extended access tags and language support. v1.1.0 came out in November. It can also now read MBTiles as input and uses better polygon simplification. On https://openstreetmap.org, in June the Shortbread layer switched to uses SVWD03, a community style that shows more detail like footpaths and shop names.This layer is great for zooming right in to see the details. Current shortbread SVWD03 rendering of Edinburgh City Center, this shows names for the closes, and shop icons and some names as well as street names/.</title>
+        <link>https://en.osm.town/@openstreetmap/117880622234660726</link>
+        <guid>https://en.osm.town/@openstreetmap/117880622234660726</guid>
+        <pubDate>Thu, 31 Dec 2026 11:12:29 +0000</pubDate>
+      </item><item>
+        <title>There have also been smaller changes to https://openstreetmap.org this year: * Rebuilt header and better menus on mobile * Accessibility fixes: labelled navigation, text for SVG icons, and a better tab order. * Directions that take building entrances into account, and Enter now submits the form. * Tag previews when uploading a GPS trace * Users can delete their own diary entries * Lakota and Cornish added as languages An OpenStreetMap mobile map, with the navigation menu selected. There is a Search Bar, Edit, header links and the profile links with a count of unread notifications.An OpenStreetMap view, in mobile proportions. There is a single black bar at the top with the lanuguage selector and menu selector shown. The map is centered on Edinburgh and surrounding areas, with roads, parks, and nearby towns labeled. The bottom of the screen shows, Copyright OpenStreetMap contributors, Make a DOnation snd Wesite and API terms links.</title>
+        <link>https://en.osm.town/@openstreetmap/117880622225111395</link>
+        <guid>https://en.osm.town/@openstreetmap/117880622225111395</guid>
+        <pubDate>Thu, 31 Dec 2026 11:12:29 +0000</pubDate>
+      </item><item>
+        <title>The four visibility levels for uploaded GPS traces, is far to complex for the systems and hard to understand for users. New uploads now can now only be Trackable or Identifiable, and there is a page to bulk-update the visibility of older traces. Trace points have moved into a new table that stores each trace as a line, which reduces the data from 2.7 TB to 468GB. This has laid the foundations for a weekly dump on https://planet.osm.org A GPS trace management page shows legacy routes with visibility settings, date filters, and a control to change 32 traces to trackable; a list of public traces includes point counts, map links, and edit options.</title>
+        <link>https://en.osm.town/@openstreetmap/117880622215958851</link>
+        <guid>https://en.osm.town/@openstreetmap/117880622215958851</guid>
+        <pubDate>Thu, 31 Dec 2026 11:12:28 +0000</pubDate>
+      </item><item>
+        <title>Moderation zones let moderators mark an area of the map as sensitive and restrict some actions there. The first use is blocking anonymous notes. Zones can have an expiry and are easy to revoke. An animated gif, showing a test polygon being drawn around an area of land, and a period of 6 hours being set.</title>
+        <link>https://en.osm.town/@openstreetmap/117880622206887713</link>
+        <guid>https://en.osm.town/@openstreetmap/117880622206887713</guid>
+        <pubDate>Thu, 31 Dec 2026 11:12:28 +0000</pubDate>
+      </item><item>
+        <title>The notification system has been expanded to include changeset comments, notes, diary entries, new followers and GPX import results, including an unread badge. There is also a new settings page for managing notifications. The notification system has been expanded to include changeset comments, notes, diary entries, new followers and GPX import results, including an unread badge. OpenStreetMap’s Notification Preferences page shows email alerts enabled for changeset and diary comments, direct messages, GPS trace import failures and successes, new followers, and note comments. An “Update Preferences” button appears below.</title>
+        <link>https://en.osm.town/@openstreetmap/117880622197896844</link>
+        <guid>https://en.osm.town/@openstreetmap/117880622197896844</guid>
+        <pubDate>Thu, 31 Dec 2026 11:12:28 +0000</pubDate>
+      </item><item>
+        <title>OpenStreetMap and been moving its maps from Leaflet to Maplibre. The minimaps, the embed page, diary map and the home location page are all done. Map layers are now defined as MapLibre styles, and the controls have been rebuilt. From the create a new diary page, A location is marked with red and coordinates shown, the map has a fine my location, and zoom in and out controls</title>
+        <link>https://en.osm.town/@openstreetmap/117880622188875460</link>
+        <guid>https://en.osm.town/@openstreetmap/117880622188875460</guid>
+        <pubDate>Thu, 31 Dec 2026 11:12:28 +0000</pubDate>
+      </item><item>
+        <title>Over 2026 there have been a lot of improvements to the code running https://openstreetmap.org As the year comes to an end it&amp;#39;s worth looking back and seeing what is new here and in some of the supporting projects.There have been 712 commits merged over 2026 so we&amp;#39;re only give a flavor of some of the changes that have been made. Read the blog post at https://blog.openstreetmap.org/2026/12/31/2026-review-of-improvements-to-openstreetmap-org-website/ Graphic announcing “OpenStreetMap website 2026 improvements,” with OSM map and magnifying glass logo on a light green background.</title>
+        <link>https://en.osm.town/@openstreetmap/117880622179813963</link>
+        <guid>https://en.osm.town/@openstreetmap/117880622179813963</guid>
+        <pubDate>Thu, 31 Dec 2026 11:12:28 +0000</pubDate>
+      </item><item>
         <title>The OpenStreetMap assembly at Chaos Communications Congress/40C3 is open! Find out more about the free map of the world, and the creatures who make it! We even have a large map printer for your offline mapping needs! https://events.ccc.de/congress/2026/hub/en/assembly/openstreetmap/ #OpenStreetMap #OSM #40c3 The OpenStreetMap stand at chaos communications Congress</title>
         <link>https://en.osm.town/@openstreetmap/117863734594072847</link>
         <guid>https://en.osm.town/@openstreetmap/117863734594072847</guid>
@@ -67,41 +102,6 @@
         <link>https://en.osm.town/@openstreetmap/117145343185774403</link>
         <guid>https://en.osm.town/@openstreetmap/117145343185774403</guid>
         <pubDate>Sun, 23 Aug 2026 14:41:21 +0000</pubDate>
-      </item><item>
-        <title>OSMF Board election soon, which means candidates will have to answer questions suggested from the community! Less than 24 hrs to add your question in! Submit your question here: https://wiki.openstreetmap.org/wiki/Talk:Foundation/AGM2026/Election_to_Board#Community_questions_to_OSMF_board_candidates,_upon_which_the_official_set_will_be_based #OSM #OSMF #OSMFAGM2026</title>
-        <link>https://en.osm.town/@openstreetmap/117136218009852647</link>
-        <guid>https://en.osm.town/@openstreetmap/117136218009852647</guid>
-        <pubDate>Sat, 22 Aug 2026 00:00:42 +0000</pubDate>
-      </item><item>
-        <title>For OSMFoundation elections, we ask members to submit questions to the candidates to be edited &amp;amp; collected together. This answers, along with their manifestos are then all published together. You&amp;#39;re obviously free to ask candidates anything you want. We just do the “edit the questions” thing to make things cleaner &amp;amp; easier. We used to have people asking 3 variants of the same question, or poorly worded questions, etc. This just makes it easier. https://wiki.openstreetmap.org/wiki/Talk:Foundation/AGM2026/Election_to_Board#Community_questions_to_OSMF_board_candidates,_upon_which_the_official_set_will_be_based #OSM #OSMF #OSMFAGM2026</title>
-        <link>https://en.osm.town/@openstreetmap/117127788707529877</link>
-        <guid>https://en.osm.town/@openstreetmap/117127788707529877</guid>
-        <pubDate>Thu, 20 Aug 2026 12:17:01 +0000</pubDate>
-      </item><item>
-        <title>We have our list of candidates for the 2026 OSMF AGM Board of Directors election. As usual, OSM community members can suggest questions, to be edited together which candidates will answer. Submit your question here: https://wiki.openstreetmap.org/wiki/Talk:Foundation/AGM2026/Election_to_Board#Community_questions_to_OSMF_board_candidates,_upon_which_the_official_set_will_be_based #OSM #OSMF #OSMFAGM2026</title>
-        <link>https://en.osm.town/@openstreetmap/117115158703276635</link>
-        <guid>https://en.osm.town/@openstreetmap/117115158703276635</guid>
-        <pubDate>Tue, 18 Aug 2026 06:45:02 +0000</pubDate>
-      </item><item>
-        <title>Less than 24 hours to nominate yourself for the OpenStreetMap Foundation Board election! Hurry up and get your name down! Check out the existing candidates! Is your name missing? https://wiki.openstreetmap.org/wiki/Foundation/AGM2026/Election_to_Board#List_of_board_candidates #OSMF #OSMFAGM2026 #OSMFoundation</title>
-        <link>https://en.osm.town/@openstreetmap/117107905528259617</link>
-        <guid>https://en.osm.town/@openstreetmap/117107905528259617</guid>
-        <pubDate>Mon, 17 Aug 2026 00:00:28 +0000</pubDate>
-      </item><item>
-        <title>Don&amp;#39;t forget, if you want to be run for the #OpenStreetMap Foundation Board of Directors, you can nominate yourself *now*! 🗳️ Do you know someone who would be a great candidate? Why not ask them to run! more info: https://wiki.openstreetmap.org/wiki/Foundation/AGM2026/Election_to_Board #OSMF #OSMFAGM2026 #OSMFoundation</title>
-        <link>https://en.osm.town/@openstreetmap/117081555340156258</link>
-        <guid>https://en.osm.town/@openstreetmap/117081555340156258</guid>
-        <pubDate>Wed, 12 Aug 2026 08:19:16 +0000</pubDate>
-      </item><item>
-        <title>The next Annual General Meeting of the OpenStreetMap Foundation will take place on Sat. 17th October 2026. (more details to follow). https://osmfoundation.org/wiki/Annual_General_Meetings/2026 #OpenStreetMap #OSM #OSMF</title>
-        <link>https://en.osm.town/@openstreetmap/117043027243421588</link>
-        <guid>https://en.osm.town/@openstreetmap/117043027243421588</guid>
-        <pubDate>Wed, 05 Aug 2026 13:01:03 +0000</pubDate>
-      </item><item>
-        <title>RE: https://en.osm.town/@sotm/116868119607797878 Feeling artistic? Want to contribute to OSM in a 2D graphical way? State of the Map (@sotm), the global #OpenStreetMap conference, has a poster section. Submit an interesting image to be shown during the conference!</title>
-        <link>https://en.osm.town/@openstreetmap/116877688629589764</link>
-        <guid>https://en.osm.town/@openstreetmap/116877688629589764</guid>
-        <pubDate>Tue, 07 Jul 2026 08:13:16 +0000</pubDate>
       </item>
   </channel>
 </rss>
